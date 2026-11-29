@@ -1,7 +1,10 @@
 # Boost make.fun's newest posts on X
 
-Entry for the make.fun bounty "Boost make.fun's newest posts on X"
-(https://make.fun/bounty/boost-x-daily-20261129-0000).
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/bima77993-bit/boost-x-daily-20261129-0000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/bima77993-bit/boost-x-daily-20261129-0000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
+Entry for the make.fun bounty [Boost make.fun's newest posts on X](https://make.fun/bounty/boost-x-daily-20261129-0000).
 
 Four quote posts on X, all from @steve_austinnn, each quoting a different one of
 make.fun's newest posts on @makefunai (Snag, Black Friday deal finder, Frontrun,
